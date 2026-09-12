@@ -1,10 +1,10 @@
-name: eShopOnWeb Build and Test
-
-#Triggers (uncomment line below to use it)
-#on: [push, pull_request, workflow_dispatch]
+name: eShopOnWeb Build and Test 
+#Triggers (uncomment line below to use it) 
+on: [push, pull_request, workflow_dispatch]
 
 jobs:
   build:
+
     runs-on: ubuntu-latest
 
     steps:
